@@ -1,8 +1,8 @@
 import React, {FC, useState} from 'react';
-import {Box, Link, Stack, Typography} from "@mui/material";
+import {Box, Stack, Typography} from "@mui/material";
 import {ILesson} from "../interfaces";
 import SchoolIcon from '@mui/icons-material/School';
-import InsertLinkIcon from '@mui/icons-material/InsertLink';
+import RoomIcon from '@mui/icons-material/Room';
 import MenuBookIcon from '@mui/icons-material/MenuBook';
 import Button from "@mui/material/Button";
 import {styled} from "@mui/material/styles";
@@ -79,15 +79,17 @@ const LessonCard: FC<{ lesson: ILesson }> = ({lesson}) => {
                         {lessonInfo?.teacher}
                     </Stack>
 
-                    <Stack direction={'row'} alignItems={'center'}>
-
-                        <Link target={'_blank'} href={lessonInfo?.link}>
-                            <Button variant="contained" sx={{width: '180px', gap: '8px'}}>
-                                <InsertLinkIcon/>
-                                Link
-                            </Button>
-                        </Link>
-
+                    <Stack direction={'row'} gap={'6px'} alignItems={'center'}>
+                        <RoomIcon/>
+                        <Typography sx={{
+                            fontWeight: 'bold',
+                            fontSize: '16px',
+                            lineHeight: '17px',
+                            color: 'rgb(20, 21, 24)',
+                            boxSizing: 'border-box',
+                        }}>
+                            {lessonInfo?.auditorium}
+                        </Typography>
                     </Stack>
 
                 </Stack> :

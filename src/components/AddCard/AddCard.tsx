@@ -19,7 +19,7 @@ import {useAppDispatch} from "../../hooks";
 
 const AddCard: FC = () => {
 
-    const {handleSubmit, control} = useForm({mode: "onChange", defaultValues: {name: "", teacher: "", link: "", type:""}})
+    const {handleSubmit, control} = useForm({mode: "onChange", defaultValues: {name: "", teacher: "", auditorium: "", type:""}})
 
     const dispatch = useAppDispatch();
 
@@ -91,13 +91,13 @@ const AddCard: FC = () => {
                                     inputRef={ref}
                                     autoFocus
                                     margin="dense"
-                                    id="link"
-                                    label="Link"
+                                    id="auditorium"
+                                    label="Auditorium"
                                     type="text"
                                     fullWidth
                                     variant="standard"
                                 />}
-                                        name={"link"}
+                                        name={"auditorium"}
                             />
 
                             <section>

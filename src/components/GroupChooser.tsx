@@ -9,14 +9,14 @@ import {useAppDispatch, useAppSelector} from "../hooks";
 import {
     AllGroupsDominatorSchedule,
     AllGroupsNumeratorSchedule,
-    NumeratorLessonsSchedule_KN_31_2
+    NumeratorLessonsSchedule
 } from "../data/lessonsSchedule/lessonsSchedule";
 import {IGroup} from "../interfaces";
 import {useState} from "react";
 import {setGroupSchedule, setIsNumeratorWeek} from "../store/slices";
 
 const GroupChooser = () => {
-    const [groupName, setGroupName] = React.useState(NumeratorLessonsSchedule_KN_31_2.group);
+    const [groupName, setGroupName] = React.useState(NumeratorLessonsSchedule.group);
 
     const dispatch = useAppDispatch();
 

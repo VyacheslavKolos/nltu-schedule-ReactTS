@@ -15,7 +15,7 @@ export interface ILesson {
     lessonInfo: {
         name: string;
         teacher: string;
-        link: string;
+        auditorium: string;
         type: string;
     } | null
 

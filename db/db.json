@@ -1,7 +1,208 @@
 {
   "AllGroupsNumeratorSchedule": [
     {
-      "group": "КН-31/2",
+      "group": "КН-51/1",
+      "isNumerator": true,
+      "schedule": [
+        {
+          "time": "8:30",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "Комплексні методи інтелект.обробки даних",
+                "teacher": "Грицюк Ю.І.",
+                "auditorium": "а.12а",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "10:20",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "Методи та технології проектування",
+                "teacher": "Борецька І.Б.",
+                "auditorium": "а.12а",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "12:10",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Методи та засоби тестування ПЗ",
+                "teacher": "Овсяк О.В.",
+                "auditorium": "а.56",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "Організація доступу до БД та ЕС",
+                "teacher": "Флуд Л.О.",
+                "auditorium": "а.53",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "КН(М)-51-1, КН(М)-51-2 Ділова іноземна мова",
+                "teacher": "Подоляк З.Р.",
+                "auditorium": "а.709",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Автоматизація проектування ІС",
+                "teacher": "Яцишин С.І.",
+                "auditorium": "а.46",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "КН(М)-5 Сучасні математичні методи в ІТ",
+                "teacher": "Процах Н.П.",
+                "auditorium": "а.56",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "15:50",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "Методи та засоби тестування ПЗ",
+                "teacher": "Овсяк О.В.",
+                "auditorium": "а.14",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "Сучасні математичні методи в ІТ",
+                "teacher": "Процах Н.П.",
+                "auditorium": "а.17",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "17:40",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "КН-51/2",
       "isNumerator": true,
       "schedule": [
         {
@@ -25,7 +226,12 @@
             },
             {
               "day": "П'ятниця",
-              "lessonInfo": null
+              "lessonInfo": {
+                "name": "Організація доступу до БД та ЕС",
+                "teacher": "Флуд Л.О.",
+                "auditorium": "а.53",
+                "type": "Лабораторне"
+              }
             }
           ]
         },
@@ -39,38 +245,23 @@
             {
               "day": "Вівторок",
               "lessonInfo": {
-                "name": "Методи та засоби ООАП",
-                "teacher": "Соколовський Я.І.",
-                "link": "https://us02web.zoom.us/j/8894953167?pwd=dmZQNW9zR1lVV3pSaU5wd1RWVUgyUT09",
-                "type": "Лекція"
+                "name": "Автоматизація проектування ІС",
+                "teacher": "Яцишин С.І.",
+                "auditorium": "а.18",
+                "type": "Лабораторне"
               }
             },
             {
               "day": "Cереда",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Яркун В.І.",
-                "link": "https://meet.google.com/tkb-nsfk-bvs",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             },
             {
               "day": "Четвер",
-              "lessonInfo": {
-                "name": "ШНМ",
-                "teacher": "Розумовський М.П.",
-                "link": "https://meet.google.com/beb-kffp-pif",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             },
             {
               "day": "П'ятниця",
-              "lessonInfo": {
-                "name": "Програмув. мобільних систем",
-                "teacher": "Івасюк Р.В.",
-                "link": "https://meet.google.com/yar-vkvb-vqm",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             }
           ]
         },
@@ -79,270 +270,64 @@
           "lessons": [
             {
               "day": "Понеділок",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Карашецький В.П.",
-                "link": "https://meet.google.com/euf-fgxw-rpr",
-                "type": "Лекція"
-              }
+              "lessonInfo": null
             },
             {
               "day": "Вівторок",
               "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Крошний І.М.",
-                "link": "https://meet.google.com/qhq-akrw-pdr",
+                "name": "КН(М)-5 Методи та засоби тестування ПЗ",
+                "teacher": "Овсяк О.В.",
+                "auditorium": "а.56",
                 "type": "Лекція"
               }
             },
             {
               "day": "Cереда",
               "lessonInfo": {
-                "name": "Технол. прог-ня та створ. прог. продуктів",
-                "teacher": "Різник О.Я.",
-                "link": "https://us05web.zoom.us/j/8980159994?pwd=NHdsL3BVemFrWWdvZjJyVHhnV3gzZz09",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Сінкевич О.В.",
-                "link": "https://meet.google.com/rki-wfdd-umk",
+                "name": "Методи та технології проектування",
+                "teacher": "Борецька І.Б.",
+                "auditorium": "а.12а",
                 "type": "Лабораторне"
               }
             },
             {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
               "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "lessons": [
+            {
+              "day": "Понеділок",
               "lessonInfo": {
-                "name": "Управління ІТ-проектами",
+                "name": "КН(М)-51-1, КН(М)-51-2 Ділова іноземна мова",
+                "teacher": "Подоляк З.Р.",
+                "auditorium": "а.709",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Автоматизація проектування ІС",
                 "teacher": "Яцишин С.І.",
-                "link": "https://meet.google.com/nnd-gtfc-muk",
-                "type": "Лабораторне"
-              }
-            }
-          ]
-        },
-        {
-          "time": "14:30",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Системний аналіз",
-                "teacher": "Олянишен Т.В.",
-                "link": "https://meet.google.com",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "Технол. прог-ня та створ. прог. продуктів",
-                "teacher": "Різник О.Я.",
-                "link": "https://us05web.zoom.us/j/8980159994?pwd=NHdsL3BVemFrWWdvZjJyVHhnV3gzZz09",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": null
-            }
-          ]
-        },
-        {
-          "time": "16:20",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Методи та засоби ООАП",
-                "teacher": "Опришко М.І.",
-                "link": "https://meet.google.com/lookup/fjbq72rz64",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": null
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": null
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "group": "КН-31/1",
-      "isNumerator": true,
-      "schedule": [
-        {
-          "time": "8:30",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Технол. прог-ня та створ. прог. продуктів",
-                "teacher": "Різник О.Я.",
-                "link": "https://us05web.zoom.us/j/8980159994?pwd=NHdsL3BVemFrWWdvZjJyVHhnV3gzZz09",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Яркун В.І.",
-                "link": "https://meet.google.com/tkb-nsfk-bvs",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": null
-            }
-          ]
-        },
-        {
-          "time": "10:20",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": {
-                "name": "Методи та засоби ООАП",
-                "teacher": "Соколовський Я.І.",
-                "link": "https://us02web.zoom.us/j/8894953167?pwd=dmZQNW9zR1lVV3pSaU5wd1RWVUgyUT09",
+                "auditorium": "а.46",
                 "type": "Лекція"
               }
             },
             {
               "day": "Cереда",
               "lessonInfo": {
-                "name": "Системний аналіз",
-                "teacher": "Олянишен Т.В.",
-                "link": "https://meet.google.com",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Сінкевич О.В.",
-                "link": "https://meet.google.com/rki-wfdd-umk",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": {
-                "name": "Методи та засоби ООАП",
-                "teacher": "Опришко М.І.",
-                "link": "https://meet.google.com/lookup/fjbq72rz64",
-                "type": "Лабораторне"
-              }
-            }
-          ]
-        },
-        {
-          "time": "12:10",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Карашецький В.П.",
-                "link": "https://meet.google.com/euf-fgxw-rpr",
+                "name": "КН(М)-5 Сучасні математичні методи в ІТ",
+                "teacher": "Процах Н.П.",
+                "auditorium": "а.56",
                 "type": "Лекція"
-              }
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Крошний І.М.",
-                "link": "https://meet.google.com/qhq-akrw-pdr",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Технол. прог-ня та створ. прог. продуктів",
-                "teacher": "Різник О.Я.",
-                "link": "https://us05web.zoom.us/j/8980159994?pwd=NHdsL3BVemFrWWdvZjJyVHhnV3gzZz09",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "ШНМ",
-                "teacher": "Розумовський М.П.",
-                "link": "https://meet.google.com/beb-kffp-pif",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": {
-                "name": "Програмув. мобільних систем",
-                "teacher": "Сало М.Ф.",
-                "link": "https://meet.google.com/mab-hbgx-eyq",
-                "type": "Лабораторне"
-              }
-            }
-          ]
-        },
-        {
-          "time": "14:30",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Управління ІТ-проектами",
-                "teacher": "Яцишин С.І.",
-                "link": "https://meet.google.com/nnd-gtfc-muk",
-                "type": "Лабораторне"
               }
             },
             {
@@ -356,54 +341,20 @@
           ]
         },
         {
-          "time": "16:20",
+          "time": "15:50",
           "lessons": [
             {
               "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": null
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": null
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": null
-            }
-          ]
-        }
-      ]
-    }
-  ],
-
-  "AllGroupsDominatorSchedule": [
-    {
-      "group": "КН-31/2",
-      "isNumerator": false,
-      "schedule": [
-        {
-          "time": "8:30",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
               "lessonInfo": {
-                "name": "Програмування мобільних систем",
-                "teacher": "Сало М.Ф.",
-                "link": "https://meet.google.com/mab-hbgx-eyq",
-                "type": "Лекція"
+                "name": "Сучасні математичні методи в ІТ",
+                "teacher": "Процах Н.П.",
+                "auditorium": "а.40",
+                "type": "Лабораторне"
               }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
             },
             {
               "day": "Cереда",
@@ -420,107 +371,7 @@
           ]
         },
         {
-          "time": "10:20",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": {
-                "name": "Системний аналіз",
-                "teacher": "Олянишен Т.В.",
-                "link": "https://meet.google.com",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": {
-                "name": "ШНМ",
-                "teacher": "Шиманський В.М.",
-                "link": "https://meet.google.com/aqh-uymy-kia",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Яркун В.І.",
-                "link": "https://meet.google.com/tkb-nsfk-bvs",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "ШНМ",
-                "teacher": "Розумовський М.П.",
-                "link": "https://meet.google.com/beb-kffp-pif",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": {
-                "name": "Програмув. мобільних систем",
-                "teacher": "Івасюк Р.В.",
-                "link": "https://meet.google.com/yar-vkvb-vqm",
-                "type": "Лабораторне"
-              }
-            }
-          ]
-        },
-        {
-          "time": "12:10",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Карашецький В.П.",
-                "link": "https://meet.google.com/euf-fgxw-rpr",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Крошний І.М.",
-                "link": "https://meet.google.com/qhq-akrw-pdr",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Управління ІТ-проектами",
-                "teacher": "Яцишин С.І.",
-                "link": "https://meet.google.com/nnd-gtfc-muk",
-                "type": "Лекція"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Сінкевич О.В.",
-                "link": "https://meet.google.com/rki-wfdd-umk",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
-              "lessonInfo": {
-                "name": "Управління ІТ-проектами",
-                "teacher": "Яцишин С.І.",
-                "link": "https://meet.google.com/nnd-gtfc-muk",
-                "type": "Лабораторне"
-              }
-            }
-          ]
-        },
-        {
-          "time": "14:30",
+          "time": "17:40",
           "lessons": [
             {
               "day": "Понеділок",
@@ -532,47 +383,7 @@
             },
             {
               "day": "Cереда",
-              "lessonInfo": {
-                "name": "Системний аналіз",
-                "teacher": "Олянишен Т.В.",
-                "link": "https://meet.google.com",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "Четвер",
-              "lessonInfo": {
-                "name": "Технол. прог-ня та створ. прог. продуктів",
-                "teacher": "Різник О.Я.",
-                "link": "https://us05web.zoom.us/j/8980159994?pwd=NHdsL3BVemFrWWdvZjJyVHhnV3gzZz09",
-                "type": "Лабораторне"
-              }
-            },
-            {
-              "day": "П'ятниця",
               "lessonInfo": null
-            }
-          ]
-        },
-        {
-          "time": "16:20",
-          "lessons": [
-            {
-              "day": "Понеділок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Вівторок",
-              "lessonInfo": null
-            },
-            {
-              "day": "Cереда",
-              "lessonInfo": {
-                "name": "Методи та засоби ООАП",
-                "teacher": "Опришко М.І.",
-                "link": "https://meet.google.com/lookup/fjbq72rz64",
-                "type": "Лабораторне"
-              }
             },
             {
               "day": "Четвер",
@@ -587,7 +398,7 @@
       ]
     },
     {
-      "group": "КН-31/1",
+      "group": "КН-51/1",
       "isNumerator": false,
       "schedule": [
         {
@@ -599,30 +410,20 @@
             },
             {
               "day": "Вівторок",
-              "lessonInfo": {
-                "name": "Програмування мобільних систем",
-                "teacher": "Сало М.Ф.",
-                "link": "https://meet.google.com/mab-hbgx-eyq",
-                "type": "Лекція"
-              }
+              "lessonInfo": null
             },
             {
               "day": "Cереда",
               "lessonInfo": {
-                "name": "Технол. прог-ня та створ. прог. продуктів",
-                "teacher": "Різник О.Я.",
-                "link": "https://us05web.zoom.us/j/8980159994?pwd=NHdsL3BVemFrWWdvZjJyVHhnV3gzZz09",
-                "type": "Лабораторне"
+                "name": "КН(М)-5 Комплексні методи інтелект.обробки даних",
+                "teacher": "Грицюк Ю.І.",
+                "auditorium": "а.6",
+                "type": "Лекція"
               }
             },
             {
               "day": "Четвер",
-              "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Яркун В.І.",
-                "link": "https://meet.google.com/tkb-nsfk-bvs",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             },
             {
               "day": "П'ятниця",
@@ -635,48 +436,28 @@
           "lessons": [
             {
               "day": "Понеділок",
-              "lessonInfo": {
-                "name": "Системний аналіз",
-                "teacher": "Олянишен Т.В.",
-                "link": "https://meet.google.com",
-                "type": "Лекція"
-              }
+              "lessonInfo": null
             },
             {
               "day": "Вівторок",
               "lessonInfo": {
-                "name": "ШНМ",
-                "teacher": "Шиманський В.М.",
-                "link": "https://meet.google.com/aqh-uymy-kia",
+                "name": "КН(М)-5 Методи та технології проектування",
+                "teacher": "Соколовський Я.І.",
+                "auditorium": "а.6",
                 "type": "Лекція"
               }
             },
             {
               "day": "Cереда",
-              "lessonInfo": {
-                "name": "Системний аналіз",
-                "teacher": "Олянишен Т.В.",
-                "link": "https://meet.google.com",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             },
             {
               "day": "Четвер",
-              "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Сінкевич О.В.",
-                "link": "https://meet.google.com/rki-wfdd-umk",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             },
             {
               "day": "П'ятниця",
-              "lessonInfo": {
-                "name": "Методи та засоби ООАП",
-                "teacher": "Опришко М.І.",
-                "link": "https://meet.google.com/lookup/fjbq72rz64",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             }
           ]
         },
@@ -686,52 +467,102 @@
             {
               "day": "Понеділок",
               "lessonInfo": {
-                "name": "Веб-технології та веб-дизайн",
-                "teacher": "Карашецький В.П.",
-                "link": "https://meet.google.com/euf-fgxw-rpr",
-                "type": "Лекція"
+                "name": "КН(М)-51-1, КН(М)-51-2 Педагогіка і психологія вищої школи",
+                "teacher": "Шикула О.П.",
+                "auditorium": "ауд.25 к.6",
+                "type": "Лабораторне"
               }
             },
             {
               "day": "Вівторок",
               "lessonInfo": {
-                "name": "Моделювання систем",
-                "teacher": "Крошний І.М.",
-                "link": "https://meet.google.com/qhq-akrw-pdr",
+                "name": "КН(М)-5 Організація доступу до БД та ЕС",
+                "teacher": "Карашецький В.П.",
+                "auditorium": "а.46",
                 "type": "Лекція"
               }
             },
             {
               "day": "Cереда",
-              "lessonInfo": {
-                "name": "Управління ІТ-проектами",
-                "teacher": "Яцишин С.І.",
-                "link": "https://meet.google.com/nnd-gtfc-muk",
-                "type": "Лекція"
-              }
+              "lessonInfo": null
             },
             {
               "day": "Четвер",
-              "lessonInfo": {
-                "name": "ШНМ",
-                "teacher": "Розумовський М.П.",
-                "link": "https://meet.google.com/beb-kffp-pif",
-                "type": "Лабораторне"
-              }
+              "lessonInfo": null
             },
             {
               "day": "П'ятниця",
               "lessonInfo": {
-                "name": "Програмув. мобільних систем",
-                "teacher": "Сало М.Ф.",
-                "link": "https://meet.google.com/mab-hbgx-eyq",
+                "name": "Автоматизація проектування ІС",
+                "teacher": "Яцишин С.І.",
+                "auditorium": "а.18",
                 "type": "Лабораторне"
               }
             }
           ]
         },
         {
-          "time": "14:30",
+          "time": "14:00",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Педагогіка і психологія вищої школи",
+                "teacher": "Шикула О.П.",
+                "auditorium": "ауд.25 к.6",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "15:50",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "КН(М)-51-1, КН(М)-51-2 Ділова іноземна мова",
+                "teacher": "Подоляк З.Р.",
+                "auditorium": "а.709",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "17:40",
           "lessons": [
             {
               "day": "Понеділок",
@@ -743,10 +574,81 @@
             },
             {
               "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "КН-51/2",
+      "isNumerator": false,
+      "schedule": [
+        {
+          "time": "8:30",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Вівторок",
               "lessonInfo": {
-                "name": "Управління ІТ-проектами",
-                "teacher": "Яцишин С.І.",
-                "link": "https://meet.google.com/nnd-gtfc-muk",
+                "name": "Методи та засоби тестування ПЗ",
+                "teacher": "Овсяк О.В.",
+                "auditorium": "а.1",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "КН(М)-5 Комплексні методи інтелект.обробки даних",
+                "teacher": "Грицюк Ю.І.",
+                "auditorium": "а.6",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "10:20",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Методи та технології проектування",
+                "teacher": "Соколовський Я.І.",
+                "auditorium": "а.6",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": {
+                "name": "Комплексні методи інтелект.обробки даних",
+                "teacher": "Грицюк Ю.І.",
+                "auditorium": "а.1",
                 "type": "Лабораторне"
               }
             },
@@ -761,7 +663,102 @@
           ]
         },
         {
-          "time": "16:20",
+          "time": "12:10",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "КН(М)-51-1, КН(М)-51-2 Педагогіка і психологія вищої школи",
+                "teacher": "Шикула О.П.",
+                "auditorium": "ауд.25 к.6",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Організація доступу до БД та ЕС",
+                "teacher": "Карашецький В.П.",
+                "auditorium": "а.46",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "КН(М)-5 Педагогіка і психологія вищої школи",
+                "teacher": "Шикула О.П.",
+                "auditorium": "ауд.25 к.6",
+                "type": "Лекція"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "15:50",
+          "lessons": [
+            {
+              "day": "Понеділок",
+              "lessonInfo": {
+                "name": "КН(М)-51-1, КН(М)-51-2 Ділова іноземна мова",
+                "teacher": "Подоляк З.Р.",
+                "auditorium": "а.709",
+                "type": "Лабораторне"
+              }
+            },
+            {
+              "day": "Вівторок",
+              "lessonInfo": null
+            },
+            {
+              "day": "Cереда",
+              "lessonInfo": null
+            },
+            {
+              "day": "Четвер",
+              "lessonInfo": null
+            },
+            {
+              "day": "П'ятниця",
+              "lessonInfo": null
+            }
+          ]
+        },
+        {
+          "time": "17:40",
           "lessons": [
             {
               "day": "Понеділок",
